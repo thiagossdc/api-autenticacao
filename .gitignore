@@ -1,0 +1,46 @@
+# 🔐 Arquivos secretos - NUNCA commitar!
+.env
+.env.local
+.env.*.local
+
+# 🗄️ Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# 🧪 Cache e temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+.cache
+*.log
+
+# 📦 Dependências
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+node_modules/
+
+# 📝 IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 🚀 Build e distribuição
+build/
+dist/
+*.egg-info/
+*.egg
